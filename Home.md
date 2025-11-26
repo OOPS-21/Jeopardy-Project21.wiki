@@ -55,7 +55,21 @@ Kendell Ferguson - 816026665
 > This can be observed in the Logger-Subscriber relationship. The concrete class Logger depends on the abstract interface Subscriber for its abstract method. Furthermore, Subscriber does not depend on any other classes. 
 
 ### Design Pattern Justification:
-pp
+**Observer**
+> The observer design pattern was used to provide automatic updates to all Subscribers(abstract observer) via Logs(concrete observer). The concrete subject (Game) is providing these updates if any change in state arises. This promotes loose coupling and increased cohesion. 
+
+**Strategy**
+> The strategy design pattern supports OCP, improves maintainability, and makes behavior easy to swap at runtime. This was applied to interchange how the input is performed depending on which file is chosen without altering the main code. This can be seen in the GameLoader, CSVLoader, JSONLoader, and XMLLoader classes. GameLoader is the interface that the other loaders implement. 
+
+**Factory**
+> The factory design pattern hides complex creational logic, supports easy extension, and lets the class decide which loader to create and use at runtime. It was used to create several concrete objects (XMLLoader, JSONLoader, CSVLoader) from their respective LoaderFactories. It lets a class defer instantiation to its subclasses.
+
+**Builder**
+> The builder pattern was used to handle event creation in order to avoid bloated constructors with null values. These event objects are created in a controlled, flexible, and step by step manner that avoids numerous constructors with long parameter fields. This greatly simplifies object creation.
+
+**Singleton**
+> The singleton design pattern can be seen in the Game and Logger classes. This is done to ensure that only one static instance of the Game or Logger exists in the entire program and provides a global point of access to that instance. The instance is also only created when needed. This prevents accidental creation, conflicting copies, and inconsistent state.
+
 
 ## Implementation
 
