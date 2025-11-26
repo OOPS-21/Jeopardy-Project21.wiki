@@ -37,7 +37,25 @@ Kendell Ferguson - 816026665
 > 3. All players are physically present and sharing the same device.
 
 ## Design (SOLID + patterns)
+### SOLID Application:
 
+**Single Responsibility Principle - a class should have one reason to change**
+> This principle is reflected in the GameBoard class and its methods. The only responsibility of this class is to manage the display of questions and categories.
+
+**Open/Closed Principle - Classes should be open for extension but closed for modification** 
+> This principle can be observed in the design by the use of an interface; GameLoader. We can add XMLLoader, JSONLoader, and CSVLoader without modifying the main code.
+
+**Liskov Substitution Principle - Subclasses should be usable wherever their parent class is expected**
+> There are no inheritance relationships, but this principle is not violated.
+
+**Interface Segregation Principle - Do not force a class to implement methods it does not need**
+> This principle is achieved by having two seperate interfaces; Loader and Factory Loader. Classes implement only the methods they need from these interfaces, respectfully.
+ 
+**Dependency Inversion Principle - High-level modules should depend on abstractions, not concrete implementations**
+> This can be observed in the Logger-Subscriber relationship. The concrete class Logger depends on the abstract interface Subscriber for its abstract method. Furthermore, Subscriber does not depend on any other classes. 
+
+### Design Pattern Justification
+pp
 
 ## Implementation
 
