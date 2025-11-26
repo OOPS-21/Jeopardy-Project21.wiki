@@ -73,7 +73,12 @@ Kendell Ferguson - 816026665
 
 ## Implementation
 ### Setup Instructions:
-Clone this repository 
+Clone this repository:
+`git clone https://github.com/OOPS-21/Jeopardy-Project21.git`
+
+`cd Jeopardy-Project21`
+
+`code .`
 
 ## Testing
 
