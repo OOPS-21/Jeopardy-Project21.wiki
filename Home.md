@@ -54,7 +54,7 @@ Kendell Ferguson - 816026665
 **Dependency Inversion Principle - High-level modules should depend on abstractions, not concrete implementations**
 > This can be observed in the Logger-Subscriber relationship. The concrete class Logger depends on the abstract interface Subscriber for its abstract method. Furthermore, Subscriber does not depend on any other classes. 
 
-### Design Pattern Justification
+### Design Pattern Justification:
 pp
 
 ## Implementation
