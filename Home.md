@@ -59,7 +59,7 @@ Kendell Ferguson - 816026665
 > The observer design pattern was used to provide automatic updates to all Subscribers(abstract observer) via Logs(concrete observer). The concrete subject (Game) is providing these updates if any change in state arises. This promotes loose coupling and increased cohesion. 
 
 **Strategy**
-> The strategy design pattern supports OCP, improves maintainability, and makes behavior easy to swap at runtime. This was applied to interchange how the input is performed depending on which file is chosen without altering the main code. This can be seen in the GameLoader, CSVLoader, JSONLoader, and XMLLoader classes. GameLoader is the interface that the other loaders implement. 
+> The strategy design pattern supports OCP, improves maintainability, and makes behavior easy to swap at runtime. This interchanges how input is performed, depending on which file is chosen without altering the main code. This can be seen in the GameLoader, CSVLoader, JSONLoader, and XMLLoader classes. GameLoader is the interface that the other loaders implement. 
 
 **Factory**
 > The factory design pattern hides complex creational logic, supports easy extension, and lets the class decide which loader to create and use at runtime. It was used to create several concrete objects (XMLLoader, JSONLoader, CSVLoader) from their respective LoaderFactories. It lets a class defer instantiation to its subclasses.
@@ -72,7 +72,8 @@ Kendell Ferguson - 816026665
 
 
 ## Implementation
-
+### Setup Instructions:
+Clone this repository 
 
 ## Testing
 
