@@ -100,9 +100,22 @@ The program requires a CSV file named `sample_game_CSV.csv` with the following c
 - `CorrectAnswer` (string): Correct Choice
 
 The program requires a JSON file named `sample_game_JSON.json` with the following fields:
+- `Category` (string): Categories available 
+- `Value` (integer): Points awarded
+- `Question` (string): Question content
+- `Options` (object): Multiple-choice options, with keys `A`, `B`, `C`, and `D` representing each choice
+- `CorrectAnswer` (string): The key of the correct option (`A`, `B`, `C`, or `D`)
 
-The program requires a XML file named `data.csv` with the following columns:
-
+The program requires a XML file named `sample_game_XML.xml` with the following columns:
+- `Category` (string): The topic or category of the question
+- `Value` (integer): The point value of the question
+- `QuestionText` (string): The text of the question 
+- `Options` (object): The multiple-choice options, with four child elements:
+* - `OptionA` (string): First Option
+* - `OptionB` (string): Second Option
+* - `OptionC` (string): Third Option
+* - `OptionD` (string): Fourth Option
+- `CorrectAnswer` (string): The key of the correct option (`A`, `B`, `C`, or `D`)
 
 ## Testing
 
