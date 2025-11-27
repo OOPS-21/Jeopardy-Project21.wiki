@@ -111,10 +111,10 @@ The program requires a XML file named `sample_game_XML.xml` with the following c
 - `Value` (integer): The point value of the question
 - `QuestionText` (string): The text of the question 
 - `Options` (object): The multiple-choice options, with four child elements:
-* - `OptionA` (string): First Option
-* - `OptionB` (string): Second Option
-* - `OptionC` (string): Third Option
-* - `OptionD` (string): Fourth Option
+- - `OptionA` (string): First Option
+- - `OptionB` (string): Second Option
+- - `OptionC` (string): Third Option
+- - `OptionD` (string): Fourth Option
 - `CorrectAnswer` (string): The key of the correct option (`A`, `B`, `C`, or `D`)
 
 ## Testing
