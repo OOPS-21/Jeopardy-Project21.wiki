@@ -82,7 +82,10 @@ Kendell Ferguson - 816026665
 `code .`
 
 **Run this project:**
-click on any class in 
+
+First, click on any class in Jeopardy-Project21\game_system\src\main\java\jeopardy_game
+
+Then, click on the run button on the top right of the tab 
 
 ## Testing
 
