@@ -119,6 +119,10 @@ The program requires a XML file named `sample_game_XML.xml` that contains multip
 
 ## Testing
 
+## Class Diagram
+
+## AI Usage
+https://docs.google.com/document/d/1LT90m5wNtIQdSCSxNHXfAP-F_9PVCP6JsLSMGLwckjI/edit?usp=sharing
 
 ## Demo Link
 https://drive.google.com/file/d/1XrgGp7W8Tqdqdu2PUvd_B5RbKDz-f8d6/view?usp=sharing
