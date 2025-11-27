@@ -87,6 +87,23 @@ First, click on any class in Jeopardy-Project21\game_system\src\main\java\jeopar
 
 Then, click on the run button on the top right of the tab 
 
+### File Format Details:
+
+The program requires a CSV file named `sample_game_CSV.csv` with the following columns:
+- `Category` (string): Categories available 
+- `Value` (integer): Points awarded
+- `Question` (string): Question content
+- `OptionA` (string): First Option
+- `OptionB` (string): Second Option
+- `OptionC` (string): Third Option
+- `OptionD` (string): Fourth Option
+- `CorrectAnswer` (string): Correct Choice
+
+The program requires a JSON file named `sample_game_JSON.json` with the following fields:
+
+The program requires a XML file named `data.csv` with the following columns:
+
+
 ## Testing
 
 
