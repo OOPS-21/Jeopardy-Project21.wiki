@@ -120,6 +120,8 @@ The program requires a XML file named `sample_game_XML.xml` that contains multip
 ## Testing
 
 ## Class Diagram
+<img width="1322" height="1128" alt="image" src="https://github.com/user-attachments/assets/9a31730f-cd53-4e04-9b4e-52fec94daea7" />
+
 
 ## AI Usage
 https://docs.google.com/document/d/1LT90m5wNtIQdSCSxNHXfAP-F_9PVCP6JsLSMGLwckjI/edit?usp=sharing
