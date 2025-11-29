@@ -92,8 +92,9 @@ code .
 **2. Run this project:**
 
 *Option 1 - Using VS Code Run Button:*
-> First, open any class in Jeopardy-Project21\game_system\src\main\java\jeopardy_game
-> Then, click the Run button in the top-right corner of the editor tab to start the program.
+
+1. Open any class in `Jeopardy-Project21\game_system\src\main\java\jeopardy_game`
+2. Click the Run button in the top-right corner of the editor tab to start the program.
 
 *Option 2 - Using Maven in the terminal:*
 ```bash
