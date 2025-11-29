@@ -79,6 +79,9 @@ Kendell Ferguson - 816026665
 **Singleton**
 > The Singleton pattern ensures that Logger and Game have only one instance throughout the program. Each class provides a static getInstance() method and a private constructor. This centralises access to these objects, prevents inconsistent state and simplifies global coordination (such as logging events or managing the game board).
 
+## Class Diagram
+<img width="1041" height="1680" alt="image" src="https://github.com/user-attachments/assets/e4a024d0-0b43-4006-b0e0-11560eb76284" />
+
 ## Implementation
 ### Setup Instructions:
 **1. Clone the repository in VS Code:**
@@ -133,10 +136,6 @@ The program requires a XML file named `sample_game_XML.xml` that contains multip
 - `CorrectAnswer` (string): The key of the correct option (`A`, `B`, `C`, or `D`)
 
 ## Testing
-
-## Class Diagram
-<img width="1101" height="1244" alt="image" src="https://github.com/user-attachments/assets/b0360969-edc4-4afd-b1cd-195de6d18792" />
-
 
 ## AI Usage
 https://docs.google.com/document/d/1LT90m5wNtIQdSCSxNHXfAP-F_9PVCP6JsLSMGLwckjI/edit?usp=sharing
