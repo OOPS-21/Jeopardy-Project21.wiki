@@ -39,37 +39,45 @@ Kendell Ferguson - 816026665
 ## Design (SOLID + patterns)
 ### SOLID Application:
 
-**Single Responsibility Principle - a class should have one reason to change**
-> This principle is reflected in the GameBoard class and its methods. The only responsibility of this class is to manage the display of questions and categories.
+**Single Responsibility Principle**
+> Each class in the system is designed to have a clear and single responsibility.
+> For example, the Logger class as it is only responsible for storing and writing game events to a CSV file. It does not handle gameplay, input or reporting.
+> Similarly, the InputHandler class handles all user input, such as selecting files, categories, questions, and answers, but does not interact with scoring or game logic.
 
-**Open/Closed Principle - Classes should be open for extension but closed for modification** 
-> This principle can be observed in the design by the use of an interface; GameLoader. We can add XMLLoader, JSONLoader, and CSVLoader without modifying the main code.
+**Open/Closed Principle** 
+> The system is designed to allow new functionality to be added without modifying existing code.
+> This principle can be observed in the system by the use of the GameLoaderFactory and GameLoader interfaces. New factories and loaders for different formats can be added without modifying the main code.
 
-**Liskov Substitution Principle - Subclasses should be usable wherever their parent class is expected**
-> There are no inheritance relationships, but this principle is not violated.
+**Liskov Substitution Principle**
+> Subclasses and implementations can be used interchangeably with their parent interface.
+> For instance, any GameLoader implementation (CSV, JSON or XML) can be used wherever a GameLoader is expected by the client code.
+> The same applies to the GameLoaderFactory implementations. This allows the Client to simply call factory.createLoader().load(filename) without special handling for each file format.
 
-**Interface Segregation Principle - Do not force a class to implement methods it does not need**
-> This principle is achieved by having two seperate interfaces; Loader and Factory Loader. Classes implement only the methods they need from these interfaces, respectfully.
+**Interface Segregation Principle**
+> Interfaces are kept minimal so classes only implement methods relevant to their role.
+> An example of this principle being achieved is in the Subscriber interface. It only contains a single update() method so subclasses, such as Logger, can implement it to receive game events without being forced to implement additional unrelated methods.
  
-**Dependency Inversion Principle - High-level modules should depend on abstractions, not concrete implementations**
-> This can be observed in the Logger-Subscriber relationship. The concrete class Logger depends on the abstract interface Subscriber for its abstract method. Furthermore, Subscriber does not depend on any other classes. 
+**Dependency Inversion Principle**
+> High-level modules rely on abstractions, not concrete implementations, to reduce coupling.
+> This can be observed in the Game-GameLoaderFactory relationship. Client depends on the GameLoaderFactory interface rather than specific factory implementations such as CSVLoaderFactory or JSONLoaderFactory.
+> In loadGame(), Game calls loaderFactory.createLoader() to obtain a GameLoader, which it then uses to load data. This allows new loader types or file formats to be introduced without modifying the Game class itself.
+
 
 ### Design Pattern Justification:
 **Observer**
-> The observer design pattern was used to provide automatic updates to all Subscribers(abstract observer) via Logs(concrete observer). The concrete subject (Game) is providing these updates if any change in state arises. This promotes loose coupling and increased cohesion. 
+> The Observer pattern is used to notify all subscribers when game events occur. Game acts as the concrete subject, and Subscriber is the abstract observer. Logger is a concrete observer that receives updates via update(Event event) whenever Game changes state. This implementation decouples event handling from the core game logic, improving maintainability and allowing additional subscribers (such as user displays) to be added without modifying Game.
 
 **Strategy**
-> The strategy design pattern supports OCP, improves maintainability, and makes behavior easy to swap at runtime. This interchanges how input is performed, depending on which file is chosen without altering the main code. This can be seen in the GameLoader, CSVLoader, JSONLoader, and XMLLoader classes. GameLoader is the interface that the other loaders implement. 
+> The Strategy pattern abstracts the game-loading behavior. The GameLoader interface defines the strategy, while the concrete implementations CSVLoader, JSONLoader and XMLLoader provide specific loading behaviors. The GameLoaderFactory selects the appropriate loader at runtime. This supports the Open/Closed Principle by allowing new file formats to be added without changing existing code, and it improves flexibility and maintainability.
 
-**Factory**
-> The factory design pattern hides complex creational logic, supports easy extension, and lets the class decide which loader to create and use at runtime. It was used to create several concrete objects (XMLLoader, JSONLoader, CSVLoader) from their respective LoaderFactories. It lets a class defer instantiation to its subclasses.
+**Abstract Factory**
+> The Factory pattern centralises the creation of loader objects. Each loader factory (CSVLoaderFactory, JSONLoaderFactory, XMLLoaderFactory) implements GameLoaderFactory to produce the corresponding GameLoader. This hides complex instantiation logic from the client and allows easy extension for new file types, promoting clean separation between object creation and usage.
 
 **Builder**
-> The builder pattern was used to handle event creation in order to avoid bloated constructors with null values. These event objects are created in a controlled, flexible, and step by step manner that avoids numerous constructors with long parameter fields. This greatly simplifies object creation.
+> The Builder pattern is used in the Event class to construct event objects step by step. Using Event.Builder, optional fields can be set without requiring multiple overloaded constructors. This simplifies object creation, avoids bloated constructors and makes event construction more readable and maintainable.
 
 **Singleton**
-> The singleton design pattern can be seen in the Game and Logger classes. This is done to ensure that only one static instance of the Game or Logger exists in the entire program and provides a global point of access to that instance. The instance is also only created when needed. This prevents accidental creation, conflicting copies, and inconsistent state.
-
+> The Singleton pattern ensures that Logger and Game have only one instance throughout the program. Each class provides a static getInstance() method and a private constructor. This centralises access to these objects, prevents inconsistent state and simplifies global coordination (such as logging events or managing the game board).
 
 ## Implementation
 ### Setup Instructions:
