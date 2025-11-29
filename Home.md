@@ -97,10 +97,10 @@ Then, click the Run button in the top-right corner of the editor tab to start th
 OR
 
 In the terminal, enter
-```powershell cd game_system```
-```powershell mvn compile exec:java "-Dexec.mainClass=jeopardy_game.Client"````
-
-
+```powershell
+cd game_system
+mvn compile exec:java "-Dexec.mainClass=jeopardy_game.Client"
+```
 
 ### File Format Details:
 
