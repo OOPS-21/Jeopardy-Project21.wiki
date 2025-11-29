@@ -83,21 +83,21 @@ Kendell Ferguson - 816026665
 ### Setup Instructions:
 **1. Clone the repository in VS Code:**
 
-`git clone https://github.com/OOPS-21/Jeopardy-Project21.git`
-
-`cd Jeopardy-Project21`
-
-`code .`
+```bash
+git clone https://github.com/OOPS-21/Jeopardy-Project21.git
+cd Jeopardy-Project21
+code .
+```
 
 **2. Run this project:**
-
+*Option 1*
+Using VS Code Run Button:
 First, open any class in Jeopardy-Project21\game_system\src\main\java\jeopardy_game
 Then, click the Run button in the top-right corner of the editor tab to start the program.
 
-OR
-
-In the terminal, enter
-```powershell
+*Option 2*
+Using Maven in the terminal:
+```bash
 cd game_system
 mvn compile exec:java "-Dexec.mainClass=jeopardy_game.Client"
 ```
