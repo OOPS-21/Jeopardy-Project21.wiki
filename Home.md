@@ -2,7 +2,9 @@
 ## Intro
 ### Team:
 😎Jivan Kheerai - 816042645
+
 😇Liann Maicoo - 816038970
+
 🤩Kendell Ferguson - 816026665
 
 ### Project Scope: 
