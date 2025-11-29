@@ -1,11 +1,9 @@
 # Jeopardy-Project21 wiki
 ## Intro
 ### Team:
-Jivan Kheerai - 816042645
-
-Liann Maicoo - 816038970
-
-Kendell Ferguson - 816026665
+😎Jivan Kheerai - 816042645
+😇Liann Maicoo - 816038970
+🤩Kendell Ferguson - 816026665
 
 ### Project Scope: 
 * The Multi-Player Jeopardy Game application aims to model a simplified version of the Jeopardy game using Java. The system facilitates local, turn-based gameplay for up to four players on a single device. It focuses on core Jeopardy mechanics such as category selection, question answering and scoring.
