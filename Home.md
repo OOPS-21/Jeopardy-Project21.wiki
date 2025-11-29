@@ -8,33 +8,39 @@ Liann Maicoo - 816038970
 Kendell Ferguson - 816026665
 
 ### Project Scope: 
-* This project aims to achieve the design, development, testing, and documentation of a Multi-Player Jeopardy Game application in Java.
-  This project also aims to practically develop the team's Object-Oriented Programming abilities.
+* The Multi-Player Jeopardy Game application aims to model a simplified version of the Jeopardy game using Java. The system facilitates local, turn-based gameplay for up to four players on a single device. It focuses on core Jeopardy mechanics such as category selection, question answering and scoring.
 
-* This project will produce a Jeopardy game with up to four players competing in turn-based gameplay. 
 
-* Features that will be implemented are:
-> 1. Loading game data from CSV, JSON, or XML file.
-> 2. Supporting 1–4 players playing on one device.
-> 3. Players taking turns choosing a category and question value.
-> 4. Presenting a question, accept answer, evaluate correctness, and update score.
-> 5. Preventing reuse of answered questions and end when all are answered or the game is quit.
-> 6. Generating a summary report (PDF, TXT, or DOCX) showing final scores and a full turn-by-turn rundown
+* In-Scope Features:
+> 1. Loading game data from external files (CSV, JSON or XML).
+> 2. Supporting 1–4 players playing on the same device.
+> 3. Turn-based gameplay where each player chooses a category and question value.
+> 4. Presenting a question, accepting player responses, validating correctness and updating scores.
+> 5. Preventing reuse of answered questions by marking used questions as unavailable.
+> 6. Game termination when all questions have been answered or the user chooses to quit.
+> 7. Generating a summary report in TXT format, showing final scores and a full turn-by-turn log
+> 8. Generating a game event log in CSV format, including when game starts and files are loaded in.
 
-* Features that will NOT be implemented are:
+* Out-of-Scope Features:
 > 1. Online or networked multiplayer gameplay (only local same-device play is supported).
-> 2. AI opponents or automated computer players (all players must be human).
+> 2. AI opponents or automated computer players (all players are human).
 > 3. Saving and loading in-progress games (no persistent game state).
+> 4. Exporting summary reports to formats other than TXT.
 
-* Some constrains include:
-> 1. Limited time due to deadline and other projects.
-> 2. No budget/expendature was allocated/spent.
-> 3. Technology limited to the team's personal computers.
+* Constraints:
+> 1. The system runs as a console-based Java application (no GUI).
+> 2. The application depends on the structure and correctness of the input files (CSV/JSON/XML) provided.
+> 3. Players must share a single keyboard/input device.
+> 4. Gameplay is strictly sequential (only one active turn at a time).
+> 5. The game uses a round-robin turn order, unlike real Jeopardy where the first to buzz in gets to answer and control the board.
+> 6. All questions must be multiple-choice, which simplifies evaluation and input handling.
+> 7. File loading and report generation rely on the local file system.
 
-* Some assumptions include: 
-> 1. Users understand basic Jeopardy-style rules before playing.
+* Assumptions: 
+> 1. Users understand the basic rules of Jeopardy before playing.
 > 2. The device running the game has sufficient resources to load all game data.
-> 3. All players are physically present and sharing the same device.
+> 3. All participating players are physically present and able to take turns entering input.
+> 4. Input files are properly formatted and accessible at runtime.
 
 ## Design (SOLID + patterns)
 ### SOLID Application:
