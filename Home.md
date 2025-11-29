@@ -13,7 +13,7 @@ Kendell Ferguson - 816026665
 
 * In-Scope Features:
 > 1. Loading game data from external files (CSV, JSON or XML).
-> 2. Supporting 1–4 players playing on the same device.
+> 2. Supporting 1-4 players playing on the same device.
 > 3. Turn-based gameplay where each player chooses a category and question value.
 > 4. Presenting a question, accepting player responses, validating correctness and updating scores.
 > 5. Preventing reuse of answered questions by marking used questions as unavailable.
@@ -141,7 +141,7 @@ The program requires a XML file named `sample_game_XML.xml` that contains multip
      - `OptionD` (string): Fourth Option
 - `CorrectAnswer` (string): The key of the correct option (`A`, `B`, `C`, or `D`)
 
-## Testing
+## Test Summary
 
 ## AI Usage
 https://docs.google.com/document/d/1LT90m5wNtIQdSCSxNHXfAP-F_9PVCP6JsLSMGLwckjI/edit?usp=sharing
