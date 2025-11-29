@@ -81,7 +81,7 @@ Kendell Ferguson - 816026665
 
 ## Implementation
 ### Setup Instructions:
-**Clone this repository:**
+**1. Clone the repository in VS Code:**
 
 `git clone https://github.com/OOPS-21/Jeopardy-Project21.git`
 
@@ -89,11 +89,18 @@ Kendell Ferguson - 816026665
 
 `code .`
 
-**Run this project:**
+**2. Run this project:**
 
-First, click on any class in Jeopardy-Project21\game_system\src\main\java\jeopardy_game
+First, open any class in Jeopardy-Project21\game_system\src\main\java\jeopardy_game
+Then, click the Run button in the top-right corner of the editor tab to start the program.
 
-Then, click on the run button on the top right of the tab 
+OR
+
+In the terminal, enter
+```powershell```
+`cd game_system`
+`mvn compile exec:java "-Dexec.mainClass=jeopardy_game.Client"`
+
 
 ### File Format Details:
 
