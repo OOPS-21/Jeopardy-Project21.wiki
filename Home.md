@@ -90,6 +90,7 @@ code .
 ```
 
 **2. Run this project:**
+
 *Option 1 - Using VS Code Run Button:*
 > First, open any class in Jeopardy-Project21\game_system\src\main\java\jeopardy_game
 > Then, click the Run button in the top-right corner of the editor tab to start the program.
