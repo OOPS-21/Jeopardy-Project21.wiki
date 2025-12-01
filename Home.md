@@ -151,6 +151,11 @@ The program requires a XML file named `sample_game_XML.xml` that contains multip
 - Additional Tests (CategoryTest, QuestionTest, GameBoardTest): Validate basic data structures and methods for handling categories, questions and the game board.
 
 > All tests were run using JUnit5 and verified expected behavior.
+Run tests in the terminal:*
+```bash
+cd game_system
+mvn test"
+```
 <img width="772" height="240" alt="image" src="https://github.com/user-attachments/assets/1e272086-03cd-4a4e-baa6-e84ac606864a" />
 
 ## Demo Link
