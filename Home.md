@@ -142,7 +142,7 @@ The program requires a XML file named `sample_game_XML.xml` that contains multip
 - `CorrectAnswer` (string): The key of the correct option (`A`, `B`, `C`, or `D`)
 
 ## Test Summary
-> The test suite validates the core functionality of the Jeopardy game. It includes:
+The test suite validates the core functionality of the Jeopardy game. It includes:
 - ParsingTest: Confirms that game data (questions, categories) is correctly loaded from each file format.
 - GamePlayTest: Ensures singleton behavior, player management, current player tracking and that questions cannot be reused once answered.
 - ScoringTest: Checks that players’ scores are updated correctly for correct and incorrect answers.
@@ -150,12 +150,13 @@ The program requires a XML file named `sample_game_XML.xml` that contains multip
 - LoggingTest: Confirms that the Logger class is a singleton and records events accurately during gameplay.
 - Additional Tests (CategoryTest, QuestionTest, GameBoardTest): Validate basic data structures and methods for handling categories, questions and the game board.
 
-> All tests were run using JUnit5 and verified expected behavior.
-Run tests in the terminal:*
+> To run tests in the terminal, enter:
 ```bash
 cd game_system
-mvn test"
+mvn test
 ```
+
+> All tests were run using JUnit5 and verified expected behavior.
 <img width="772" height="240" alt="image" src="https://github.com/user-attachments/assets/1e272086-03cd-4a4e-baa6-e84ac606864a" />
 
 ## Demo Link
